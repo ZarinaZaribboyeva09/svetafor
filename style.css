@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(6, 93, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.traffic-light{
+    width: 100px;
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+.light{
+    width: 60px;
+    height: 60px;
+    margin: 10px auto;
+    border-radius: 50%;
+    background-color: #555;
+    transition:  background-color 0.5s;
+
+}
+.red.on {
+    background-color: red;
+}
+.yellow.on {
+    background-color: yellow;
+}
+.green.on {
+background-color: green;
+}
