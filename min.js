@@ -1,4 +1,4 @@
-let lights =['red', 'yellow', 'green'];
+let lights =['redd', 'yellow', 'green'];
 let index =0;
 
 function updateLight(){

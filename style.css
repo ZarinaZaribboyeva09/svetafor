@@ -22,7 +22,7 @@ body{
     transition:  background-color 0.5s;
 
 }
-.red.on {
+.redd.on {
     background-color: red;
 }
 .yellow.on {
